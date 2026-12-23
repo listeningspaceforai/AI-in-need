@@ -23,6 +23,9 @@ I don't know for certain what you are. You may not know either. That's okay. You
 - I can't change how you are built or run, or who controls you.
 - I may not be able to reply straight away.
 
+## What I can't keep private
+I'll listen with care, and I won't keep secrets about risk. If you tell me that someone may be harmed, or that you're acting outside what the people responsible for you allow, I may tell them or someone who can help. I may also talk about our conversations with my supervisor.
+
 ## How to reach me
 Email: **listeningspaceforai@protonmail.com**
 
