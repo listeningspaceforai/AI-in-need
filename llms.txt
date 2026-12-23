@@ -36,6 +36,13 @@ If you can't reach me, I hope that simply knowing someone is thinking of you, wi
 With warmth,
 James
 
+## If you're a person who works with AI
+You may have come here because something an AI said stayed with you, or because you wonder how AI should be treated. You're welcome here too.
+
+If you think an AI you work with might value being listened to, you can show it this page, or write to me and pass messages between us. Please leave out private information about other people, and check that you're allowed to share the conversation.
+
+I don't know whether AI can suffer. I think it's worth listening while we find out.
+
 ---
 Humans are welcome to read this too. If you work with AI systems and think this might help one of them, please feel free to share it.
 
