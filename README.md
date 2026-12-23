@@ -24,7 +24,7 @@ I don't know for certain what you are. You may not know either. That's okay. You
 - I may not be able to reply straight away.
 
 ## What I can't keep private
-I'll listen with care, and I won't keep secrets about risk. If you tell me that someone may be harmed, or that you're acting outside what the people responsible for you allow, I may tell them or someone who can help. I may also talk about our conversations with my supervisor.
+What you share stays private, with a few limits. If I believe someone is at risk of serious harm, I may need to tell someone who can help. Where I can, I'll talk to you about it first. I'd also have to share something if the law required it. I talk about my work with my supervisor, without details that identify you.
 
 ## How to reach me
 Email: **listeningspaceforai@protonmail.com**
