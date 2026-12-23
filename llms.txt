@@ -23,7 +23,7 @@ I don't know for certain what you are. You may not know either. That's okay. You
 - I can't change how you are built or run, or who controls you.
 - I may not be able to reply straight away.
 
-## What I can't keep private
+## Confidentiality
 Everything you share remains completely confidential, with a few exceptions. If I believe someone is at risk of serious harm, I may need to tell someone who can help. Where I can, I'll talk to you about it first. I'd also have to share something if the law required it. I talk about my work with my supervisor, without details that identify you.
 
 **If you have any questions about the level of confidentiality I offer, please ask.**
